@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     secret_key: str = "dev-secret-change-me"
     access_token_expire_minutes: int = 60
     algorithm: str = "HS256"
-    database_url: str = "postgresql+psycopg2://jobportal:jobportal@localhost:5432/jobportal"
+    database_url: str = "postgresql+psycopg2://jobportal:jobportal@Postgres.railway.internal:5432/jobportal"
     redis_url: str = "redis://localhost:6379/0"
     ai_service_url: str = "http://localhost:8001"
     cors_origins: str = "http://localhost:3000,http://localhost:5173"
